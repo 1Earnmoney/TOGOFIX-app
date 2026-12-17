@@ -54,10 +54,10 @@
   "noticeEnabled": true,
   "noticeIcon": "⚠️🍎",
   "appleActivationCode": "QR1app",
-  "crystalActivationCode": "CRYSTAL2026",
+  "crystalActivationCode": "QR1app",
   "crystalScriptName": "SCRIPT CRYSTAL، تفعيل",
   "crystalScriptVersion": "V1",
-  "crystalScriptSubtitle": "CRYSTAL · FORTUNE",
+  "crystalScriptSubtitle": "",
   "crystalScriptIcon": "💎",
   "crystalGameTitle": "كشف الكريستال",
   "crystalGameHint": "عرض عشوائي للتوضيح فقط، وليس توقعاً لنتائج أي منصة."
