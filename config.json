@@ -23,7 +23,7 @@
   "showId": true,
   "scriptVersion": "V77",
   "scriptIcon": "🍎",
-  "scriptRegisterLabel": "التسجيل في PariPulse",
+  "scriptRegisterLabel": "التسجيل في Megapari",
   "scriptRegisterUrl": "https://qr1.megapari-578764.com/",
   "idPlaceholder": "أدخل الـ ID الخاص بك",
   "codePlaceholder": "أدخل كود التفعيل",
@@ -60,5 +60,5 @@
   "crystalScriptSubtitle": "",
   "crystalScriptIcon": "💎",
   "crystalGameTitle": "كشف الكريستال",
-  "crystalGameHint": "عرض عشوائي للتوضيح فقط، وليس توقعاً لنتائج أي منصة."
+  "crystalGameHint": "Megapari"
 }
